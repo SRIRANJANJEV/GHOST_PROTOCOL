@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+coverage/
+*.log
+
+# Vite
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Build
+*.tsbuildinfo
